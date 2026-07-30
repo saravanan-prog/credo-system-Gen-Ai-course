@@ -13,13 +13,29 @@ Topics
 - ChatGPT, Gemini, Claude, Copilot
 - What is an LLM?
 - How ChatGPT works — high-level explanation
+- Tokens
+- Context window
+- Parameters
+- Training vs inference
+- Transformer architecture — high level
+
+
+
 ##### Practical
 ##### Students try:
 ```
-    ChatGPT
+    Use ChatGPT/Gemini/Claude
     Prompt-based text generation
+    Compare good vs bad prompts
     Summarization
     Translation
     Question answering
+    Generate text, code, JSON
+    Ask AI to summarize documents
 
 ```
+Mini Project:
+```
+👉 AI Prompt Playground
+```
+
